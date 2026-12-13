@@ -44,7 +44,7 @@ Open the project using a local development server, such as the Live Server exten
 
 ## Acknowledgments
 
-Noroff for providing the project brief, learning resources, and feedback throughout the Front-End Development programme.
+Noroff School of Technology and Digital Media.
 
 ## Author
 
