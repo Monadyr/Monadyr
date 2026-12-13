@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mona Dyrhol, front-end development student at Noroff. Explore my projects, technical skills and passion for web design and development.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+  <title>Mona Dyrhol | Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <p>MONA DYRHOL</p>
+<!-- Dropdown button with email -->
+    <div class="dropdown">
+      <button type="button" aria-expanded="false" class="dropdown-btn">Contact <span class="arrow">↓</span></button>
+      <div class="dropdown-body" hidden>
+        <a href="mailto:mondyr07442@stud.noroff.no?subject=Inquiry"  class="email-link">Email me</a>
+      </div>
+    </div>
+  </header>
+
+  <hr>
+
+  <main>
+    <section class="header">
+      <p class="pretitle">HELLO, I'M MONA 👋🏼</p>
+      <h1 class="title">Frontend developer</h1>
+      <p>This is my portfolio website, where you can view my work!</p>
+    </section>
+
+    <section class="section">
+      <h2 class="subtitle">Selected projects</h2>
+      <div class="card-wrapper">
+
+<!-- HTML and CSS -->
+        <article class="card rd" id="rainyDays">
+          <div class="img-wrapper">
+            <img class="thumbnail-img rd" src="assets/thumbnails/RainyDays.webp" alt="Screenshot of the homepage for Rainy Days website.">
+          </div>
+          <h3>Rainy Days</h3>
+          <div class="links">
+            <a href="https://github.com/Monadyr/html-css-mona-dyrhol" class="btn" target="_blank">GitHub</a>
+            <a href="https://monadyr.github.io/html-css-mona-dyrhol/" class="btn" target="_blank">Live site</a>
+          </div>
+          <div class="description-text">
+              <p>An outdoor clothing store designed for people who enjoy outdoor activities in all weather conditions.</p>
+          </div>
+        </article>
+
+<!-- Semester Project 1 -->
+        <article class="card cs" id="communityScience">
+          <div class="img-wrapper">
+            <img class="thumbnail-img cs" src="assets/thumbnails/CommunityScienceM.webp" alt="Screenshot of the homepage for Community Science Museum website.">
+          </div>
+          <h3>Community Science Museum</h3>
+          <div class="links">
+            <a href="https://github.com/Monadyr/sp1-mona-dyrhol" class="btn" target="_blank">GitHub</a>
+            <a href="https://monadyr.github.io/sp1-mona-dyrhol/" class="btn" target="_blank">Live site</a>
+          </div>
+          <div class="description-text">
+              <p>An informative and engaging science museum website designed for children and families.</p>
+          </div>
+        </article>
+
+<!-- JavaScript 1  -->
+        <article class="card se" id="squareEyes">
+          <div class="img-wrapper">
+            <img class="thumbnail-img se" src="assets/thumbnails/SquareEyes.webp" alt="Screenshot of the homepage for Square Eyes website.">
+          </div>
+          <h3>Square Eyes</h3>
+          <div class="links">
+            <a href="https://github.com/Monadyr/js1-mona-dyrhol" class="btn" target="_blank">GitHub</a>
+            <a href="https://monadyr.github.io/js1-mona-dyrhol/index.html" class="btn" target="_blank">Live site</a>
+          </div>
+          <div class="description-text">
+              <p>A movie shopping website where users can browse through and complete a checkout flow</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="subtitle">About me</h2>
+      <p class="text"> 
+        I am a frontend development student at Noroff School of Technology and Digital Media. 
+      </p>
+      <p class="text"> 
+        My current focus is on developing my skills in HTML, CSS and JavaScript.
+      </p>
+      <p class="text">
+        I'm naturally curious, looking for opportunities to learn, experiment and grow as a developer.
+      </p>
+      <p class="text">Thanks for exploring my site! </p>
+      
+<!-- CV and Cover Letter -->
+      <div class="card-wrapper action-btns">
+        <a href="" class="btn" target="_blank">View CV</a>
+        <a href="" class="btn" target="_blank">View Cover letter</a>
+      </div>   
+    </section>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>&copy; MONA DYRHOL <span id="year"></span></p>
+  </footer>
+  
+</body>
+</html>
